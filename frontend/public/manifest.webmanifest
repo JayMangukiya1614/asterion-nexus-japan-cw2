@@ -1,0 +1,9 @@
+{
+  "name": "Asterion Nexus \u2014 Japan Operations",
+  "short_name": "Nexus JP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#1B2A4A",
+  "description": "Mobile Web Component Platform for Knowledge Governance, Specialist Allocation, and Offline Field Evidence across Japan Operations."
+}
